@@ -1,0 +1,11 @@
+uPT5S934JzrslJVKRsSJ6NCdLDm1meOZEMcYZKs/KRTAUPXwoj+CTUZ2myrfdSUNrgdPzXHgVCqCwiKKMEUIjNGStCckS7oGCdrHJLY93d7cBCQDjkn+sknF2qHN6TC1UJ9YzKARgW9NebR+EJOzkHECWyXbrozKZFneZDuyxAbELxVgb4WRxVKrG0mN2DBOIfV3LU5Ie/qy1rvIwqKMDsCThFGkJADgunVQnLW0yzdWwVfDKsHnaMzNMLdM5BTDQinKlTOt2GVmu9XdR3Dyl87jEH1b5WANgoBpVVHQaFm6ETwJTnrNwHsKFw3aaEfg+dngNlLc4SLWJMzHT9VgeA==
+tela=51
+tela.min=21
+tela.arquivo=telas-51.zip
+tela.sha=714086a9ea9faff18c9bd9ddd4c66ca2879518de057ceeba3fdf68dad37ae702
+tela.tam=1837302
+app=21
+app.nome=2.1
+app.arquivo=Sexta-Feira-2.1.apk
+app.sha=2af62a5e839f3be96b6047e92b55698a3606538a4ee04847f02b685dd511bb09
+app.tam=23843020
